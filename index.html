@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <title>NANDAKRISHNAN — EDITOR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="scroll-progress"><span></span></div>
+  <div class="page-cut" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-label">NANDAKRISHNAN / EDITOR</span>
+      <div class="loader-line"><span></span></div>
+      <span class="loader-count">00</span>
+    </div>
+  </div>
+
+  <header class="nav">
+    <a class="brand magnetic" href="#top">NANDAKRISHNAN<span>.</span></a>
+    <div class="nav-meta">
+      <span class="status"><i></i> AVAILABLE FOR WORK</span>
+      <span class="clock" id="clock">00:00:00</span>
+    </div>
+    <a class="nav-cta magnetic" href="#contact">LET'S WORK <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero-vignette"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-particles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="hero-scanlines" aria-hidden="true"></div>
+      <div class="hero-energy" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="hero-spotlight" id="heroSpotlight" aria-hidden="true"></div>
+      <div class="hero-shards" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <div class="hero-topline">
+        <span>NANDAKRISHNAN / EDITOR</span>
+        <span>FILM × MOTION × STORY</span>
+      </div>
+
+      <div class="hero-title">
+        <p class="eyebrow reveal">EDITING IS THE SPACE BETWEEN FRAMES</p>
+        <h1>
+          <span class="line reveal">NANDA</span>
+          <span class="line accent reveal">KRISHNAN.</span>
+        </h1>
+        <p class="hero-role reveal">EDITOR / MOTION DESIGN / VISUAL STORYTELLING</p>
+      </div>
+
+      <div class="hero-command reveal" aria-hidden="true">
+        <span class="command-kicker">LIVE EDIT SYSTEM</span>
+        <div class="command-readout"><b>RHYTHM</b><i style="--v:82%"></i></div>
+        <div class="command-readout"><b>IMPACT</b><i style="--v:94%"></i></div>
+        <div class="command-readout"><b>STORY</b><i style="--v:88%"></i></div>
+      </div>
+
+      <div class="edit-stage" id="editStage">
+        <div class="stage-shadow"></div>
+
+        <div class="float-tag tag-school" data-mode="school">SCHOOL / 01</div>
+        <div class="float-tag tag-motion" data-mode="motion">MOTION / 02</div>
+        <div class="float-tag tag-trailer" data-mode="trailer">TRAILER / 03</div>
+        <div class="float-tag tag-brand" data-mode="brand">BRAND / 04</div>
+
+        <div class="film-frame" id="filmFrame">
+          <div class="frame-chrome">
+            <span>REC</span><span>00:00:12:18</span><span>4K / 24</span>
+          </div>
+          <div class="frame-screen" id="frameScreen">
+            <div class="screen-grid"></div>
+            <div class="screen-copy" id="screenCopy">FRAME<br>ONE</div>
+            <div class="screen-corner c1"></div><div class="screen-corner c2"></div>
+            <div class="screen-corner c3"></div><div class="screen-corner c4"></div>
+          </div>
+          <div class="frame-footer">
+            <span>SEQUENCE_001</span>
+            <span id="frameMode">EDIT</span>
+          </div>
+        </div>
+
+        <div class="floating-frame frame-small frame-a">
+          <div></div>
+        </div>
+        <div class="floating-frame frame-small frame-b">
+          <div></div>
+        </div>
+        <div class="floating-type">CUT<br><i>01—24</i></div>
+
+      </div>
+
+      <div class="scrub-control reveal" id="heroScrub">
+        <div class="scrub-label">
+          <span>TIMELINE SCRUB</span>
+          <span id="scrubValue">50%</span>
+        </div>
+        <input id="scrubRange" type="range" min="0" max="100" value="50" aria-label="Timeline scrub">
+        <div class="scrub-track">
+          <div class="scrub-fill" id="scrubFill"></div>
+          <i id="scrubDot"></i>
+        </div>
+      </div>
+
+      <div class="hero-timeline reveal" aria-hidden="true">
+        <div class="timeline-head">
+          <span>SEQ_001 / NANDAKRISHNAN</span>
+          <span>24 FPS / LIVE CUT</span>
+        </div>
+        <div class="timeline-ruler">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="timeline-tracks">
+          <span class="track-label">V1</span>
+          <div class="track">
+            <b class="clip clip-purple">OPEN</b><b class="clip clip-white">TITLE</b><b class="clip clip-gray short"></b><b class="clip clip-pink">MOTION</b><b class="clip clip-purple">IMPACT</b>
+          </div>
+          <span class="track-label">A1</span>
+          <div class="track">
+            <b class="clip clip-gray">PULSE</b><b class="clip clip-purple short"></b><b class="clip clip-white">HIT</b><b class="clip clip-gray">RISE</b><b class="clip clip-pink short"></b>
+          </div>
+          <span class="playhead"></span>
+        </div>
+        <span class="timeline-hint">DRAG THE FRAME / SCRUB THE CUT</span>
+      </div>
+
+      <div class="hero-bottom">
+        <p class="hero-copy reveal">
+          School films. Motion graphics. Trailers.<br>
+          Brands. Reels. Stories.
+        </p>
+        <div class="hero-instruction reveal">
+          <span>MOVE / DRAG / HOVER</span>
+          <b>THE FRAME RESPONDS TO YOU</b>
+        </div>
+        <a class="scroll-hint magnetic reveal" href="#work">
+          <span>ENTER THE WORK</span><b>↓</b>
+        </a>
+      </div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-number">01 — WHAT I CUT</div>
+      <div class="intro-content">
+        <p class="giant-copy split-text">
+          ONE EDITOR.<br>
+          <em>EVERY KIND</em><br>
+          OF <span>STORY.</span>
+        </p>
+        <div class="service-marquee">
+          <span>FILMS</span><b>×</b><span>TRAILERS</span><b>×</b><span>SCHOOL EVENTS</span><b>×</b><span>MOTION GRAPHICS</span><b>×</b><span>COMMERCIALS</span><b>×</b><span>REELS</span><b>×</b><span>VFX</span>
+        </div>
+        <div class="intro-bottom">
+          <p>From a 30-second school teaser to a full cinematic edit — the medium changes, the obsession with the cut doesn't.</p>
+          <span>01—05</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-pad work-head">
+        <div class="section-number">02 — SELECTED WORK</div>
+        <div class="work-filter">08 PROJECTS / 06 CATEGORIES</div>
+      </div>
+      <div class="category-strip">
+        <button class="active" data-filter="all">ALL</button><button data-filter="SCHOOL FILM">SCHOOL</button><button data-filter="MOTION GRAPHICS">MOTION</button><button data-filter="TRAILER">TRAILERS</button><button data-filter="COMMERCIAL">BRANDS</button><button data-filter="SOCIAL / REELS">SOCIAL</button>
+      </div>
+      <div class="project-list">
+        <article class="project" data-project="01" data-type="SCHOOL FILM" data-title="THE HOUSE WAKES" data-description="A school production turned into a fast cinematic identity piece." data-role="EDIT / STORY / MOTION" data-software="PREMIERE PRO / AFTER EFFECTS" data-year="2026">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-01.jpg"><source src="assets/project-01.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">SCHOOL FILM</span>
+            <span class="project-view">OPEN / 01 ↗</span>
+          </div>
+          <div class="project-info"><span>01</span><h2>THE<br>HOUSE WAKES</h2><span>EDIT / STORY / MOTION</span></div>
+        </article>
+        <article class="project project-offset" data-project="02" data-type="MOTION GRAPHICS" data-title="TYPE IN MOTION" data-description="Kinetic typography, transitions and graphic systems built around rhythm." data-role="MOTION / DESIGN / EDIT" data-software="AFTER EFFECTS / PREMIERE PRO" data-year="2026">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-02.jpg"><source src="assets/project-02.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">MOTION GRAPHICS</span>
+            <span class="project-view">OPEN / 02 ↗</span>
+          </div>
+          <div class="project-info"><span>02</span><h2>TYPE<br>IN MOTION</h2><span>MOTION / DESIGN / EDIT</span></div>
+        </article>
+        <article class="project" data-project="03" data-type="TRAILER" data-title="AFTER LIGHT" data-description="A trailer cut designed around tension, release and visual escalation." data-role="EDIT / COLOR" data-software="PREMIERE PRO / DAVINCI" data-year="2026">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-03.jpg"><source src="assets/project-03.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">TRAILER</span>
+            <span class="project-view">OPEN / 03 ↗</span>
+          </div>
+          <div class="project-info"><span>03</span><h2>AFTER<br>LIGHT</h2><span>EDIT / COLOR</span></div>
+        </article>
+        <article class="project project-offset" data-project="04" data-type="EVENT FILM" data-title="ENERGY IN MOTION" data-description="Hundreds of moments compressed into one visual pulse." data-role="EDIT / MOTION / COLOR" data-software="PREMIERE PRO / AFTER EFFECTS" data-year="2026">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-04.jpg"><source src="assets/project-04.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">EVENT FILM</span>
+            <span class="project-view">OPEN / 04 ↗</span>
+          </div>
+          <div class="project-info"><span>04</span><h2>ENERGY<br>IN MOTION</h2><span>EDIT / MOTION / COLOR</span></div>
+        </article>
+        <article class="project" data-project="05" data-type="COMMERCIAL" data-title="NO FILTER" data-description="A brand piece where cuts, type and movement become the product language." data-role="EDIT / MOTION" data-software="PREMIERE PRO / AFTER EFFECTS" data-year="2025">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-05.jpg"><source src="assets/project-05.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">COMMERCIAL</span>
+            <span class="project-view">OPEN / 05 ↗</span>
+          </div>
+          <div class="project-info"><span>05</span><h2>NO<br>FILTER</h2><span>EDIT / MOTION</span></div>
+        </article>
+        <article class="project project-offset" data-project="06" data-type="SHORT FILM" data-title="THE SPACE BETWEEN" data-description="A story-first edit built around pauses, looks and what isn't said." data-role="EDIT / STORY" data-software="PREMIERE PRO / DAVINCI" data-year="2025">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-06.jpg"><source src="assets/project-06.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">SHORT FILM</span>
+            <span class="project-view">OPEN / 06 ↗</span>
+          </div>
+          <div class="project-info"><span>06</span><h2>THE<br>SPACE BETWEEN</h2><span>EDIT / STORY</span></div>
+        </article>
+        <article class="project" data-project="07" data-type="SOCIAL / REELS" data-title="SCROLL / STOP" data-description="Short-form edits designed to earn the first second and hold attention." data-role="EDIT / MOTION / VFX" data-software="PREMIERE PRO / AFTER EFFECTS" data-year="2025">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-07.jpg"><source src="assets/project-07.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">SOCIAL / REELS</span>
+            <span class="project-view">OPEN / 07 ↗</span>
+          </div>
+          <div class="project-info"><span>07</span><h2>SCROLL<br>/ STOP</h2><span>EDIT / MOTION / VFX</span></div>
+        </article>
+        <article class="project project-offset" data-project="08" data-type="EXPERIMENTAL" data-title="NOISE TO SIGNAL" data-description="A visual playground of distortion, VFX and impossible transitions." data-role="EDIT / VFX / COLOR" data-software="AFTER EFFECTS / DAVINCI" data-year="2024">
+          <div class="project-media">
+            <video autoplay muted loop playsinline poster="assets/project-08.jpg"><source src="assets/project-08.mp4" type="video/mp4"></video>
+            <div class="media-overlay"></div>
+            <span class="project-type">EXPERIMENTAL</span>
+            <span class="project-view">OPEN / 08 ↗</span>
+          </div>
+          <div class="project-info"><span>08</span><h2>NOISE<br>TO SIGNAL</h2><span>EDIT / VFX / COLOR</span></div>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="about-profile section-pad" id="about-profile">
+      <div class="section-number">03 — ABOUT ME</div>
+      <div class="about-profile-grid">
+        <div class="profile-visual" id="profileVisual">
+          <div class="profile-glow"></div>
+          <div class="profile-fragments" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="profile-orbit orbit-one"></div>
+          <div class="profile-orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-photo-wrap">
+              <img src="assets/profile.jpeg" alt="Nandakrishnan — Editor" class="profile-photo" id="profilePhoto">
+              <div class="profile-placeholder" id="profilePlaceholder">
+                <span>YOUR<br>PHOTO</span>
+              </div>
+              <div class="profile-scan"></div>
+            </div>
+            <div class="profile-card-meta">
+              <span>NANDAKRISHNAN</span>
+              <span>EDITOR / 2026</span>
+            </div>
+          </div>
+          <div class="profile-float pf-one">EDIT / 01</div>
+          <div class="profile-float pf-two">MOTION / 02</div>
+          <div class="profile-float pf-three">STORY / 03</div>
+        </div>
+
+        <div class="about-copy">
+          <p class="about-kicker">I'M THE PERSON BEHIND THE CUT.</p>
+          <h2 class="about-headline split-text">
+            I TURN RAW<br>
+            FOOTAGE INTO<br>
+            <span>FEELING.</span>
+          </h2>
+          <div class="about-reveal-copy">
+            <p>
+              I'm Nandakrishnan — an editor working across school productions,
+              trailers, short films, motion graphics, commercials, reels and
+              visual experiments.
+            </p>
+            <p>
+              I care about rhythm, visual language and the tiny decisions that
+              make a sequence feel intentional. My job isn't just to put clips
+              together. It's to make the viewer feel something before they
+              realise why.
+            </p>
+          </div>
+          <div class="skill-pills">
+            <span>PREMIERE PRO</span>
+            <span>AFTER EFFECTS</span>
+            <span>DAVINCI RESOLVE</span>
+            <span>MOTION DESIGN</span>
+            <span>COLOR</span>
+            <span>VFX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="kinetic-break" aria-hidden="true">
+      <div class="kinetic-line line-a">CUT / MOVE / FEEL / CUT / MOVE / FEEL /</div>
+      <div class="kinetic-line line-b">FRAME × RHYTHM × MOTION × STORY ×</div>
+    </section>
+
+    <section class="process section-pad">
+      <div class="section-number">04 — HOW I WORK</div>
+      <div class="process-grid">
+        <div class="process-card"><span>01</span><h3>INGEST</h3><p>Every frame gets a place. Every useful detail gets found.</p><div class="process-icon filmstrip"></div></div>
+        <div class="process-card"><span>02</span><h3>FIND RHYTHM</h3><p>Build the invisible timing that makes an edit feel inevitable.</p><div class="process-icon waveform"></div></div>
+        <div class="process-card"><span>03</span><h3>BREAK IT</h3><p>Motion, type, VFX and transitions enter only when the story needs them.</p><div class="process-icon crosshair"></div></div>
+        <div class="process-card"><span>04</span><h3>LOCK PICTURE</h3><p>Clean, intentional, export-ready — nothing left accidental.</p><div class="process-icon frame"></div></div>
+      </div>
+    </section>
+
+    <section class="reel section-pad">
+      <div class="section-number">05 — SHOWREEL</div>
+      <div class="reel-frame">
+        <video controls playsinline poster="assets/showreel-poster.jpg">
+          <source src="assets/showreel.mp4" type="video/mp4">
+        </video>
+        <div class="reel-caption">
+          <span>SHOWREEL / 2026</span>
+          <span>PLAY FILM ↗</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="section-number">06 — ABOUT / EXPERIENCE</div>
+      <div class="about-layout">
+        <h2 class="split-text">NOT JUST<br><span>THE CUT.</span></h2>
+        <div class="about-text">
+          <p class="large">I work from the first frame to the final export — finding rhythm, building tension and making visuals feel intentional.</p>
+          <p>I’m interested in the space between technical precision and instinct: pacing, composition, soundless rhythm, motion, color and the tiny decisions that make an edit feel alive.</p>
+          <div class="experience">
+            <div><span>2026</span><b>Independent Editor</b><small>Films / Trailers / Commercials / Social</small></div>
+            <div><span>2025</span><b>Editor / Motion</b><small>Events / Campaigns / Digital</small></div>
+            <div><span>2024</span><b>Editing & Visual Experiments</b><small>Short films / Reels / Personal work</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="section-number">07 — CONTACT</div>
+      <div class="contact-main">
+        <p class="split-text">HAVE A PROJECT<br>IN MIND?</p>
+        <a href="mailto:your@email.com" class="contact-link magnetic">LET'S WORK <span>↗</span></a>
+      </div>
+      <div class="contact-footer">
+        <div>
+          <span>EMAIL</span>
+          <a href="mailto:your@email.com">your@email.com</a>
+        </div>
+        <div>
+          <span>WHATSAPP</span>
+          <a href="https://wa.me/910000000000" target="_blank" rel="noopener">+91 00000 00000</a>
+        </div>
+        <div>
+          <span>INSTAGRAM</span>
+          <a href="https://instagram.com/" target="_blank" rel="noopener">@yourhandle</a>
+        </div>
+        <span class="copyright">© 2026 NANDAKRISHNAN</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-shell">
+      <button class="modal-close magnetic" id="modalClose" aria-label="Close project">CLOSE <span>×</span></button>
+      <div class="modal-progress"><span id="modalProgress"></span></div>
+      <div class="modal-media">
+        <video id="modalVideo" controls playsinline></video>
+        <div class="modal-media-placeholder" id="modalPlaceholder">
+          <span>PROJECT PREVIEW</span>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="modal-kicker">
+          <span id="modalNumber">01</span>
+          <span id="modalType">TRAILER / FILM</span>
+          <span id="modalYear">2026</span>
+        </div>
+        <div class="modal-title-row">
+          <h2 id="modalTitle">AFTER<br>LIGHT</h2>
+          <p id="modalDescription"></p>
+        </div>
+        <div class="modal-meta">
+          <div><span>ROLE</span><b id="modalRole">EDIT / COLOR / SOUND DESIGN</b></div>
+          <div><span>SOFTWARE</span><b id="modalSoftware">PREMIERE PRO / AFTER EFFECTS / DAVINCI</b></div>
+          <div><span>YEAR</span><b id="modalYear2">2026</b></div>
+        </div>
+      </div>
+      <div class="modal-nav">
+        <button id="prevProject" class="magnetic">← PREVIOUS</button>
+        <button id="nextProject" class="magnetic">NEXT →</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
